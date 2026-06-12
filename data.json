@@ -1,0 +1,102 @@
+{
+    "personalInfo": {
+        "name": "蒋蔓",
+        "age": 20,
+        "gender": "女",
+        "hometown": "云南文山",
+        "mbti": "INFP",
+        "phone": "15758844518",
+        "education": {
+            "university": "昆明学院",
+            "major": "数据科学与大数据技术",
+            "grade": "大三",
+            "enrollmentYear": 2022,
+            "expectedGraduation": 2026
+        }
+    },
+    "personality": {
+        "mbtiType": "INFP",
+        "description": "调停者型人格，富有想象力、理想主义，富有同情心，善于倾听和理解他人。注重内在价值观，追求有意义的生活。",
+        "strengths": [
+            "富有创造力和想象力",
+            "善于倾听和共情",
+            "对他人感受敏感",
+            "理想主义，追求美好",
+            "忠诚于在乎的人和事",
+            "具有较强的文字表达能力"
+        ],
+        "interests": [
+            "数据分析与可视化",
+            "阅读与写作",
+            "摄影与旅行",
+            "咖啡文化",
+            "烹饪美食",
+            "志愿服务"
+        ]
+    },
+    "skills": {
+        "programming": ["Python", "R", "SQL", "Java"],
+        "tools": ["Pandas", "NumPy", "Matplotlib", "Tableau", "MySQL", "MongoDB"],
+        "languages": ["中文", "英语"],
+        "certificates": [
+            "Python数据分析能力认证",
+            "MySQL数据库认证",
+            "大学英语四级"
+        ]
+    },
+    "hometown": {
+        "name": "云南文山",
+        "province": "云南省",
+        "autonomousRegion": "壮族苗族自治州",
+        "highlights": [
+            "普者黑风景区",
+            "坝美世外桃源",
+            "老君山国家级自然保护区",
+            "文山壮族苗族自治州博物馆"
+        ],
+        "food": [
+            "文山米线",
+            "酸汤米线",
+            "壮族花米饭",
+            "苗家酸肉"
+        ]
+    },
+    "university": {
+        "name": "昆明学院",
+        "location": "昆明市",
+        "province": "云南省",
+        "established": 1977,
+        "website": "https://www.kmu.edu.cn",
+        "description": "昆明学院是云南省属综合性普通本科院校，学校坚持立德树人根本任务，培养了大量应用型人才。"
+    },
+    "contact": {
+        "phone": "15758844518",
+        "email": "jiangman@kmu.edu.cn",
+        "socialMedia": {
+            "wechat": "Jm15758844518",
+            "qq": "123456789"
+        }
+    },
+    "aboutMe": {
+        "introduction": "我是来自云南文山的蒋蔓，现就读于昆明学院数据科学与大数据技术专业，是一名大三的学生。我是一个典型的INFP，热爱生活，喜欢用数据讲述故事。",
+        "goals": "希望成为一名优秀的数据分析师，用数据为社会创造价值。",
+        "motto": "保持热爱，奔赴山海。"
+    },
+    "externalLinks": [
+        {
+            "name": "昆明学院官网",
+            "url": "https://www.kmu.edu.cn",
+            "description": "我的学校官网"
+        },
+        {
+            "name": "云南省人民政府",
+            "url": "https://www.yn.gov.cn",
+            "description": "云南省政府官方网站"
+        },
+        {
+            "name": "文山壮族苗族自治州",
+            "url": "http://www.wenshan.gov.cn",
+            "description": "我的家乡官网"
+        }
+    ]
+}
